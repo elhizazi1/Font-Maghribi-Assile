@@ -38,7 +38,7 @@ REGULAR = ROOT / "fonts/ttf/MaghribiAssile-Regular.ttf"
 
 FAMILY = "Maghribi Assile"
 PS_FAMILY = "MaghribiAssile"
-VERSION = "1.000"          # must match the shipped Regular (left untouched)
+VERSION = "1.001"          # must match the shipped Regular
 
 # ---------------------------------------------------------------- parameters
 # Outline offset in font units (upem 2048).  Regular stems are ~140 units.

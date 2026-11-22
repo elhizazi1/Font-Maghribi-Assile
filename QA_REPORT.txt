@@ -1,23 +1,23 @@
-Maghribi Assile 1.0.0 — file verification
-Release date: 2026-11-19
+Maghribi Assile v1.0.1 — binary metadata verification
 
-fonts/variable/MaghribiAssile[wght].ttf | version=1.0 | SHA256=57cdb80b215666601d96ef67c2213646bf1ca729e511339286963c650eb23bb3
-fonts/variable/MaghribiAssile[wght].woff2 | version=1.0 | SHA256=76dac65c4eb4339dfe675b49d066afff3cc387d81f2c757034e7391ad5802f6c
-fonts/ttf/MaghribiAssile-Black.ttf | version=1.0 | SHA256=ea90fa15556783d1670bcaf3501211b3546bb2d3f31ad655282c55a360db96a2
-fonts/ttf/MaghribiAssile-Bold.ttf | version=1.0 | SHA256=1910ddd0432201e895f35dedda2af0b924dbc2d62cc529291f8b3262c9356709
-fonts/ttf/MaghribiAssile-ExtraBold.ttf | version=1.0 | SHA256=f714d913c5bec111a310150b1b05fce16d48b3af2756abb2ceca5caf4f8d10eb
-fonts/ttf/MaghribiAssile-ExtraLight.ttf | version=1.0 | SHA256=3cfa4616166fea1aab5d0c4eac055cdb64b60316d14b7a0e7020a25ede4676c9
-fonts/ttf/MaghribiAssile-Light.ttf | version=1.0 | SHA256=8adef616f10f99e5ccd32420f1de36a09efa974d0bd3e39a3b0de2b5ac65b8ac
-fonts/ttf/MaghribiAssile-Medium.ttf | version=1.0 | SHA256=e11c2bbcbaa73779830c542dfa3fb1932bc6f7fa422e4cbb2550601cad58a37c
-fonts/ttf/MaghribiAssile-Regular.ttf | version=1.0 | SHA256=7cd4efc96a252f5261f37870c9d58cf63fa73781a08abbcd695b02ee767cb9fd
-fonts/ttf/MaghribiAssile-SemiBold.ttf | version=1.0 | SHA256=ad0fb5765c7b093f29505e23c6f62a67372e0ba2d07cd99cd1f870d14d1f0888
-fonts/ttf/MaghribiAssile-Thin.ttf | version=1.0 | SHA256=8b58c02f58df95cf9f8d72f61890b214de47c3cca37be2a5beed5c1aa5ba1116
-fonts/woff2/MaghribiAssile-Black.woff2 | version=1.0 | SHA256=a604bd17313f14216608af27d8211d85786947c0662b1b9ea7631fbf0fad2e6c
-fonts/woff2/MaghribiAssile-Bold.woff2 | version=1.0 | SHA256=06d2ac75521099544de32514836b2933fbaee82c830930d748965dea0fbcad25
-fonts/woff2/MaghribiAssile-ExtraBold.woff2 | version=1.0 | SHA256=d8ce5f66f559abcc1ab3be5de59d66d0f849735e19ab778b7e503758c12317fd
-fonts/woff2/MaghribiAssile-ExtraLight.woff2 | version=1.0 | SHA256=496143c63bd18ed73b59ca12cc6d82464301109f918a1d38ba2a27044661810f
-fonts/woff2/MaghribiAssile-Light.woff2 | version=1.0 | SHA256=b3bdbee9cc2322f499d03d0079031e2e4401dd9256fda30c2f873af260a26ff8
-fonts/woff2/MaghribiAssile-Medium.woff2 | version=1.0 | SHA256=927c947333533d36adb94df6bcc587843bba0c691aafb95a101a280fe31c4a73
-fonts/woff2/MaghribiAssile-Regular.woff2 | version=1.0 | SHA256=6e3652bc72c0fc10241d90f673432c3457e81b7a0c3bc528683ed4a0120070d4
-fonts/woff2/MaghribiAssile-SemiBold.woff2 | version=1.0 | SHA256=2127150fda902a3dc70f3312cae691392a232c7dae614140e1ed64e733fc3afa
-fonts/woff2/MaghribiAssile-Thin.woff2 | version=1.0 | SHA256=9e608d2ae0a1adf8eef2ee0eaad288127a52cc98c14e20e25da953c575e73908
+fonts/maghribi-assile.ttf | version=1.001 | SHA256=f2c89de2590e0fa838352f893956d1d8bab7ba3ceeafadb4287792efa069b9c2
+fonts/ttf/MaghribiAssile-Black.ttf | version=1.001 | SHA256=4457e98844954668c904e110800bd5d65ed4e1b019cd45b490b2631e1c4534f3
+fonts/ttf/MaghribiAssile-Bold.ttf | version=1.001 | SHA256=5761461df9117ffc4e34b17d65f4a35b0b013cbf598ca1d4e4b056e66fa82f9f
+fonts/ttf/MaghribiAssile-ExtraBold.ttf | version=1.001 | SHA256=beb63abcbfe836ea33a3792fd1527eea3344d2061c052068558050dbf32a288c
+fonts/ttf/MaghribiAssile-ExtraLight.ttf | version=1.001 | SHA256=2ccf044c6b4bedb3ea23cfb183b772bfc4a071951d0c4cc6aeba1f1e553c0c42
+fonts/ttf/MaghribiAssile-Light.ttf | version=1.001 | SHA256=ddd69f74c7da7ff6c64f7fc0f9a777a9a1c8003d679ea502e5c5be274e2c5104
+fonts/ttf/MaghribiAssile-Medium.ttf | version=1.001 | SHA256=3d1c3d69629bc04b7c2dbd098c82967b2166c4b299d7a3f0604d171f13c4cd00
+fonts/ttf/MaghribiAssile-Regular.ttf | version=1.001 | SHA256=f2c89de2590e0fa838352f893956d1d8bab7ba3ceeafadb4287792efa069b9c2
+fonts/ttf/MaghribiAssile-SemiBold.ttf | version=1.001 | SHA256=55e5a452b0e766cdc1920238a5547bf4d5251418b7d49482748ce6851eada65e
+fonts/ttf/MaghribiAssile-Thin.ttf | version=1.001 | SHA256=3daf40fbda5d053cb71fe4b52de05cd495e98f364ebc4a52125be5b08f343a60
+fonts/variable/MaghribiAssile[wght].ttf | version=1.001 | SHA256=49aa6f04c09237df7806673f54d406e860e8c89e77cd91efe2227d623bf3ce0a
+fonts/variable/MaghribiAssile[wght].woff2 | version=1.001 | SHA256=5932698897f46926a5b0a9783d073794ef16fd692b48124f33b9478cc4fd8a1d
+fonts/woff2/MaghribiAssile-Black.woff2 | version=1.001 | SHA256=be02178a10b66f1b0c39e69bf0a6bbd1945be6613b7360343f0f897ce5956583
+fonts/woff2/MaghribiAssile-Bold.woff2 | version=1.001 | SHA256=e392568606a8bbabb1d297f1f5336e236c5eebfc5111f8b8e4da5b6a502c43d1
+fonts/woff2/MaghribiAssile-ExtraBold.woff2 | version=1.001 | SHA256=9bbe8820b5f75e779400a500d55da96de5d8b39aa15f7ee79b8c2b2c2f86807c
+fonts/woff2/MaghribiAssile-ExtraLight.woff2 | version=1.001 | SHA256=551731b78dff5997b2948b1651704089d76bb6b7cce4797e2ca4a9a964216557
+fonts/woff2/MaghribiAssile-Light.woff2 | version=1.001 | SHA256=cd27f4fec39b6a20d55e05496bf1f76e68133fee9070d9d2331e6c6187f5c9fe
+fonts/woff2/MaghribiAssile-Medium.woff2 | version=1.001 | SHA256=486e7fe07513361df954ceeb10983c5527930a6d875447b64b834420c07f25f4
+fonts/woff2/MaghribiAssile-Regular.woff2 | version=1.001 | SHA256=3d9d770d80e4363776f2f606640790ded665726e7d562d29a2c5ff304816f673
+fonts/woff2/MaghribiAssile-SemiBold.woff2 | version=1.001 | SHA256=a89e8d73961e7732c9ec325abfaf3e6af4e60a3191b9bb5d855bcdb5ed412dc2
+fonts/woff2/MaghribiAssile-Thin.woff2 | version=1.001 | SHA256=36c31f2ecd1f23ce9e138041ceef558726c677c8c72591c40923fc3ecf457561

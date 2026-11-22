@@ -29,7 +29,7 @@ for w, style in WEIGHTS:
     ttf = root / f"fonts/ttf/MaghribiAssile-{style}.ttf"
     f = TTFont(ttf)
     assert f["OS/2"].usWeightClass == w, (style, f["OS/2"].usWeightClass)
-    assert f.getGlyphOrder() == ref_order and len(ref_order) == 414, style
+    assert f.getGlyphOrder() == ref_order and len(ref_order) == 415, style
     assert gsub_maps(f) == ref_gsub, f"GSUB differs in {style}"
     assert f["name"].getDebugName(6) == f"MaghribiAssile-{style}"
     assert f["name"].getDebugName(1) in ("Maghribi Assile", f"Maghribi Assile {style}")

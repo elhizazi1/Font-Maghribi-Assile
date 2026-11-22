@@ -417,18 +417,19 @@
     <GlyphID id="411" name="lamwithalefisolated"/>
     <GlyphID id="412" name="lamwithaleffinal"/>
     <GlyphID id="413" name="zerowidthnobreakspace"/>
+    <GlyphID id="414" name="minusmath"/>
   </GlyphOrder>
 
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0x805a66b9"/>
+    <fontRevision value="1.001"/>
+    <checkSumAdjustment value="0x4cec7187"/>
     <magicNumber value="0x5f0f3cf5"/>
-    <flags value="00000000 00001010"/>
+    <flags value="00000000 00001000"/>
     <unitsPerEm value="2048"/>
     <created value="Thu Nov 19 00:00:00 2026"/>
-    <modified value="Thu Nov 19 22:02:38 2026"/>
+    <modified value="Sun Nov 22 00:06:51 2026"/>
     <xMin value="-540"/>
     <yMin value="-740"/>
     <xMax value="3306"/>
@@ -457,13 +458,13 @@
     <reserved2 value="0"/>
     <reserved3 value="0"/>
     <metricDataFormat value="0"/>
-    <numberOfHMetrics value="414"/>
+    <numberOfHMetrics value="415"/>
   </hhea>
 
   <maxp>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="0x10000"/>
-    <numGlyphs value="414"/>
+    <numGlyphs value="415"/>
     <maxPoints value="169"/>
     <maxContours value="7"/>
     <maxCompositePoints value="0"/>
@@ -611,7 +612,7 @@
     <mtx name="arabicsemicolon" width="653" lsb="160"/>
     <mtx name="asciicircum" width="960" lsb="37"/>
     <mtx name="asciitilde" width="1365" lsb="147"/>
-    <mtx name="asterisk" width="865" lsb="158"/>
+    <mtx name="asterisk" width="865" lsb="227"/>
     <mtx name="at" width="1877" lsb="102"/>
     <mtx name="b" width="1045" lsb="-1"/>
     <mtx name="backslash" width="1045" lsb="113"/>
@@ -633,7 +634,7 @@
     <mtx name="circumflex" width="683" lsb="56"/>
     <mtx name="colon" width="464" lsb="150"/>
     <mtx name="comma" width="463" lsb="150"/>
-    <mtx name="copyright" width="640" lsb="38"/>
+    <mtx name="copyright" width="1180" lsb="65"/>
     <mtx name="currency" width="1195" lsb="35"/>
     <mtx name="d" width="1067" lsb="44"/>
     <mtx name="dad" width="3171" lsb="62"/>
@@ -652,7 +653,7 @@
     <mtx name="dammatanisolated" width="587" lsb="192"/>
     <mtx name="dammatanlow" width="485" lsb="70"/>
     <mtx name="dammatanonhamza" width="424" lsb="-1"/>
-    <mtx name="degree" width="946" lsb="105"/>
+    <mtx name="degree" width="946" lsb="0"/>
     <mtx name="delete" width="1600" lsb="87"/>
     <mtx name="dieresis" width="1567" lsb="76"/>
     <mtx name="divide" width="1131" lsb="31"/>
@@ -714,7 +715,7 @@
     <mtx name="grave" width="683" lsb="168"/>
     <mtx name="greater" width="1365" lsb="142"/>
     <mtx name="guillemotleft" width="1365" lsb="142"/>
-    <mtx name="guillemotright" width="1749" lsb="175"/>
+    <mtx name="guillemotright" width="1365" lsb="142"/>
     <mtx name="guilsinglleft" width="614" lsb="83"/>
     <mtx name="guilsinglright" width="614" lsb="83"/>
     <mtx name="h" width="1131" lsb="50"/>
@@ -782,6 +783,7 @@
     <mtx name="meemisolated" width="718" lsb="69"/>
     <mtx name="meemmedial" width="1052" lsb="-38"/>
     <mtx name="micro" width="896" lsb="-7"/>
+    <mtx name="minusmath" width="1100" lsb="80"/>
     <mtx name="multiply" width="960" lsb="58"/>
     <mtx name="n" width="1131" lsb="52"/>
     <mtx name="nine" width="1131" lsb="113"/>
@@ -796,7 +798,7 @@
     <mtx name="oe" width="917" lsb="96"/>
     <mtx name="one" width="1131" lsb="288"/>
     <mtx name="onehalf" width="1749" lsb="114"/>
-    <mtx name="onequarter" width="1749" lsb="175"/>
+    <mtx name="onequarter" width="1787" lsb="0"/>
     <mtx name="onesuperior" width="661" lsb="32"/>
     <mtx name="ordfeminine" width="854" lsb="70"/>
     <mtx name="ordmasculine" width="854" lsb="50"/>
@@ -833,7 +835,7 @@
     <mtx name="quotesingle" width="320" lsb="101"/>
     <mtx name="r" width="811" lsb="51"/>
     <mtx name="rayaleflam" width="1716" lsb="53"/>
-    <mtx name="registered" width="683" lsb="82"/>
+    <mtx name="registered" width="1841" lsb="0"/>
     <mtx name="reh" width="784" lsb="-464"/>
     <mtx name="rehisolated" width="807" lsb="-426"/>
     <mtx name="righttoleft" width="45" lsb="-258"/>
@@ -842,7 +844,7 @@
     <mtx name="sadisolated" width="3241" lsb="132"/>
     <mtx name="sadmedial" width="1782" lsb="0"/>
     <mtx name="scaron" width="1195" lsb="35"/>
-    <mtx name="section" width="683" lsb="61"/>
+    <mtx name="section" width="1041" lsb="0"/>
     <mtx name="seen" width="1962" lsb="36"/>
     <mtx name="seenisolated" width="1957" lsb="36"/>
     <mtx name="seenmedial" width="1154" lsb="-53"/>
@@ -902,7 +904,7 @@
     <mtx name="thehisolated" width="1507" lsb="128"/>
     <mtx name="thehmedial" width="614" lsb="-47"/>
     <mtx name="three" width="1131" lsb="163"/>
-    <mtx name="threequarters" width="917" lsb="-10"/>
+    <mtx name="threequarters" width="1787" lsb="0"/>
     <mtx name="threesuperior" width="683" lsb="270"/>
     <mtx name="trademark" width="1843" lsb="202"/>
     <mtx name="two" width="1131" lsb="98"/>
@@ -932,7 +934,7 @@
     <mtx name="yehwithhamzaabovefinal" width="1587" lsb="30"/>
     <mtx name="yehwithhamzaaboveisolated" width="1595" lsb="-5"/>
     <mtx name="yehwithhamzaabovemedial" width="741" lsb="-32"/>
-    <mtx name="yen" width="410" lsb="161"/>
+    <mtx name="yen" width="1287" lsb="0"/>
     <mtx name="z" width="917" lsb="61"/>
     <mtx name="zah" width="1633" lsb="-91"/>
     <mtx name="zahisolated" width="1605" lsb="-86"/>
@@ -1396,6 +1398,7 @@
       <map code="0x2039" name="guilsinglleft"/><!-- SINGLE LEFT-POINTING ANGLE QUOTATION MARK -->
       <map code="0x203a" name="guilsinglright"/><!-- SINGLE RIGHT-POINTING ANGLE QUOTATION MARK -->
       <map code="0x2122" name="trademark"/><!-- TRADE MARK SIGN -->
+      <map code="0x2212" name="minusmath"/><!-- MINUS SIGN -->
       <map code="0xe816" name="rayaleflam"/><!-- ???? -->
       <map code="0xe818" name="shaddawithfathatanisolated"/><!-- ???? -->
       <map code="0xe820" name="fathalow"/><!-- ???? -->
@@ -6328,28 +6331,26 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="asterisk" xMin="158" yMin="4" xMax="871" yMax="719">
+    <TTGlyph name="asterisk" xMin="277" yMin="475" xMax="763" yMax="1005">
       <contour>
-        <pt x="871" y="610" on="1"/>
-        <pt x="764" y="473" on="0"/>
-        <pt x="650" y="359" on="1"/>
-        <pt x="753" y="253" on="0"/>
-        <pt x="865" y="113" on="1"/>
-        <pt x="739" y="4" on="1"/>
-        <pt x="643" y="125" on="0"/>
-        <pt x="532" y="243" on="1"/>
-        <pt x="408" y="127" on="0"/>
-        <pt x="267" y="25" on="1"/>
-        <pt x="165" y="151" on="1"/>
-        <pt x="292" y="237" on="0"/>
-        <pt x="417" y="359" on="1"/>
-        <pt x="281" y="489" on="0"/>
-        <pt x="158" y="570" on="1"/>
-        <pt x="262" y="697" on="1"/>
-        <pt x="393" y="603" on="0"/>
-        <pt x="532" y="474" on="1"/>
-        <pt x="641" y="588" on="0"/>
-        <pt x="744" y="719" on="1"/>
+        <pt x="548" y="475" on="1"/>
+        <pt x="492" y="475" on="1"/>
+        <pt x="492" y="692" on="1"/>
+        <pt x="305" y="583" on="1"/>
+        <pt x="277" y="632" on="1"/>
+        <pt x="464" y="740" on="1"/>
+        <pt x="277" y="848" on="1"/>
+        <pt x="305" y="897" on="1"/>
+        <pt x="492" y="788" on="1"/>
+        <pt x="492" y="1005" on="1"/>
+        <pt x="548" y="1005" on="1"/>
+        <pt x="548" y="788" on="1"/>
+        <pt x="735" y="897" on="1"/>
+        <pt x="763" y="848" on="1"/>
+        <pt x="576" y="740" on="1"/>
+        <pt x="763" y="632" on="1"/>
+        <pt x="735" y="583" on="1"/>
+        <pt x="548" y="692" on="1"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -7181,51 +7182,87 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="copyright" xMin="38" yMin="796" xMax="628" yMax="1441">
+    <TTGlyph name="copyright" xMin="-191" yMin="594" xMax="857" yMax="1644">
       <contour>
-        <pt x="628" y="896" on="1"/>
-        <pt x="528" y="796" on="0"/>
-        <pt x="464" y="796" on="1"/>
-        <pt x="407" y="796" on="0"/>
-        <pt x="407" y="864" on="1"/>
-        <pt x="407" y="959" on="1"/>
-        <pt x="253" y="799" on="0"/>
-        <pt x="162" y="799" on="1"/>
-        <pt x="108" y="799" on="0"/>
-        <pt x="38" y="878" on="0"/>
-        <pt x="38" y="932" on="1"/>
-        <pt x="38" y="1070" on="0"/>
-        <pt x="407" y="1242" on="1"/>
-        <pt x="407" y="1310" on="1"/>
-        <pt x="407" y="1405" on="0"/>
-        <pt x="329" y="1405" on="1"/>
-        <pt x="249" y="1405" on="0"/>
-        <pt x="198" y="1331" on="1"/>
-        <pt x="154" y="1268" on="0"/>
-        <pt x="148" y="1183" on="1"/>
-        <pt x="102" y="1183" on="1"/>
-        <pt x="102" y="1340" on="1"/>
-        <pt x="253" y="1441" on="0"/>
-        <pt x="390" y="1441" on="1"/>
-        <pt x="507" y="1441" on="0"/>
-        <pt x="507" y="1348" on="1"/>
-        <pt x="507" y="914" on="1"/>
-        <pt x="507" y="876" on="0"/>
-        <pt x="531" y="876" on="1"/>
-        <pt x="564" y="876" on="0"/>
-        <pt x="628" y="934" on="1"/>
+        <pt x="582" y="999" on="1"/>
+        <pt x="563" y="906" on="0"/>
+        <pt x="435" y="806" on="0"/>
+        <pt x="334" y="806" on="1"/>
+        <pt x="202" y="806" on="0"/>
+        <pt x="45" y="976" on="0"/>
+        <pt x="45" y="1117" on="1"/>
+        <pt x="45" y="1260" on="0"/>
+        <pt x="204" y="1431" on="0"/>
+        <pt x="334" y="1431" on="1"/>
+        <pt x="391" y="1431" on="0"/>
+        <pt x="501" y="1405" on="0"/>
+        <pt x="562" y="1377" on="1"/>
+        <pt x="562" y="1226" on="1"/>
+        <pt x="503" y="1226" on="1"/>
+        <pt x="491" y="1303" on="0"/>
+        <pt x="410" y="1376" on="0"/>
+        <pt x="336" y="1376" on="1"/>
+        <pt x="252" y="1376" on="0"/>
+        <pt x="166" y="1246" on="0"/>
+        <pt x="166" y="1117" on="1"/>
+        <pt x="166" y="989" on="0"/>
+        <pt x="251" y="861" on="0"/>
+        <pt x="334" y="861" on="1"/>
+        <pt x="403" y="861" on="0"/>
+        <pt x="483" y="929" on="0"/>
+        <pt x="498" y="999" on="1"/>
       </contour>
       <contour>
-        <pt x="413" y="1183" on="1"/>
-        <pt x="317" y="1163" on="0"/>
-        <pt x="240" y="1116" on="1"/>
-        <pt x="139" y="1054" on="0"/>
-        <pt x="139" y="974" on="1"/>
-        <pt x="139" y="884" on="0"/>
-        <pt x="230" y="884" on="1"/>
-        <pt x="326" y="884" on="0"/>
-        <pt x="375" y="992" on="1"/>
-        <pt x="411" y="1072" on="0"/>
+        <pt x="333" y="1644" on="1"/>
+        <pt x="440" y="1644" on="0"/>
+        <pt x="626" y="1566" on="0"/>
+        <pt x="704" y="1489" on="1"/>
+        <pt x="781" y="1412" on="0"/>
+        <pt x="857" y="1226" on="0"/>
+        <pt x="857" y="1117" on="1"/>
+        <pt x="857" y="1010" on="0"/>
+        <pt x="781" y="825" on="0"/>
+        <pt x="704" y="748" on="1"/>
+        <pt x="626" y="671" on="0"/>
+        <pt x="440" y="594" on="0"/>
+        <pt x="333" y="594" on="1"/>
+        <pt x="226" y="594" on="0"/>
+        <pt x="40" y="671" on="0"/>
+        <pt x="-38" y="748" on="1"/>
+        <pt x="-115" y="825" on="0"/>
+        <pt x="-191" y="1010" on="0"/>
+        <pt x="-191" y="1117" on="1"/>
+        <pt x="-191" y="1226" on="0"/>
+        <pt x="-115" y="1412" on="0"/>
+        <pt x="-38" y="1489" on="1"/>
+        <pt x="40" y="1566" on="0"/>
+        <pt x="226" y="1644" on="0"/>
+      </contour>
+      <contour>
+        <pt x="333" y="1571" on="1"/>
+        <pt x="240" y="1571" on="0"/>
+        <pt x="81" y="1504" on="0"/>
+        <pt x="14" y="1438" on="1"/>
+        <pt x="-52" y="1372" on="0"/>
+        <pt x="-119" y="1210" on="0"/>
+        <pt x="-119" y="1117" on="1"/>
+        <pt x="-119" y="1026" on="0"/>
+        <pt x="-52" y="866" on="0"/>
+        <pt x="14" y="799" on="1"/>
+        <pt x="81" y="733" on="0"/>
+        <pt x="240" y="666" on="0"/>
+        <pt x="333" y="666" on="1"/>
+        <pt x="426" y="666" on="0"/>
+        <pt x="587" y="733" on="0"/>
+        <pt x="653" y="799" on="1"/>
+        <pt x="719" y="865" on="0"/>
+        <pt x="785" y="1025" on="0"/>
+        <pt x="785" y="1117" on="1"/>
+        <pt x="785" y="1211" on="0"/>
+        <pt x="718" y="1372" on="0"/>
+        <pt x="653" y="1438" on="1"/>
+        <pt x="587" y="1504" on="0"/>
+        <pt x="426" y="1571" on="0"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -8121,26 +8158,37 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="degree" xMin="105" yMin="46" xMax="835" yMax="863">
+    <TTGlyph name="degree" xMin="235" yMin="664" xMax="711" yMax="1140">
       <contour>
-        <pt x="835" y="452" on="1"/>
-        <pt x="514" y="452" on="1"/>
-        <pt x="514" y="199" on="1"/>
-        <pt x="430" y="199" on="1"/>
-        <pt x="430" y="452" on="1"/>
-        <pt x="105" y="452" on="1"/>
-        <pt x="105" y="535" on="1"/>
-        <pt x="430" y="535" on="1"/>
-        <pt x="430" y="863" on="1"/>
-        <pt x="514" y="863" on="1"/>
-        <pt x="514" y="535" on="1"/>
-        <pt x="835" y="535" on="1"/>
+        <pt x="473" y="1037" on="1"/>
+        <pt x="416" y="1037" on="0"/>
+        <pt x="338" y="958" on="0"/>
+        <pt x="338" y="900" on="1"/>
+        <pt x="338" y="843" on="0"/>
+        <pt x="415" y="767" on="0"/>
+        <pt x="473" y="767" on="1"/>
+        <pt x="530" y="767" on="0"/>
+        <pt x="608" y="844" on="0"/>
+        <pt x="608" y="900" on="1"/>
+        <pt x="608" y="956" on="0"/>
+        <pt x="529" y="1037" on="0"/>
       </contour>
       <contour>
-        <pt x="835" y="46" on="1"/>
-        <pt x="105" y="46" on="1"/>
-        <pt x="105" y="129" on="1"/>
-        <pt x="835" y="129" on="1"/>
+        <pt x="473" y="1140" on="1"/>
+        <pt x="521" y="1140" on="0"/>
+        <pt x="610" y="1103" on="0"/>
+        <pt x="642" y="1069" on="1"/>
+        <pt x="676" y="1035" on="0"/>
+        <pt x="711" y="950" on="0"/>
+        <pt x="711" y="900" on="1"/>
+        <pt x="711" y="801" on="0"/>
+        <pt x="572" y="664" on="0"/>
+        <pt x="472" y="664" on="1"/>
+        <pt x="370" y="664" on="0"/>
+        <pt x="235" y="799" on="0"/>
+        <pt x="235" y="900" on="1"/>
+        <pt x="235" y="1001" on="0"/>
+        <pt x="373" y="1140" on="0"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -8266,60 +8314,40 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="divide" xMin="31" yMin="97" xMax="1088" yMax="1508">
+    <TTGlyph name="divide" xMin="134" yMin="469" xMax="985" yMax="1136">
       <contour>
-        <pt x="1088" y="207" on="1"/>
-        <pt x="812" y="97" on="1"/>
-        <pt x="763" y="97" on="1"/>
-        <pt x="763" y="429" on="1"/>
-        <pt x="655" y="282" on="0"/>
-        <pt x="586" y="217" on="1"/>
-        <pt x="463" y="100" on="0"/>
-        <pt x="345" y="100" on="1"/>
-        <pt x="180" y="100" on="0"/>
-        <pt x="180" y="334" on="1"/>
-        <pt x="180" y="881" on="1"/>
-        <pt x="180" y="968" on="0"/>
-        <pt x="87" y="968" on="1"/>
-        <pt x="67" y="968" on="0"/>
-        <pt x="31" y="962" on="1"/>
-        <pt x="31" y="1009" on="1"/>
-        <pt x="374" y="1070" on="1"/>
-        <pt x="374" y="1031" on="1"/>
-        <pt x="332" y="1019" on="0"/>
-        <pt x="332" y="962" on="1"/>
-        <pt x="332" y="343" on="1"/>
-        <pt x="332" y="212" on="0"/>
-        <pt x="431" y="212" on="1"/>
-        <pt x="583" y="212" on="0"/>
-        <pt x="688" y="436" on="1"/>
-        <pt x="774" y="620" on="0"/>
-        <pt x="774" y="792" on="1"/>
-        <pt x="774" y="970" on="0"/>
-        <pt x="667" y="970" on="1"/>
-        <pt x="648" y="970" on="0"/>
-        <pt x="610" y="962" on="1"/>
-        <pt x="610" y="1009" on="1"/>
-        <pt x="958" y="1070" on="1"/>
-        <pt x="958" y="1031" on="1"/>
-        <pt x="914" y="1024" on="0"/>
-        <pt x="914" y="962" on="1"/>
-        <pt x="914" y="319" on="1"/>
-        <pt x="914" y="226" on="0"/>
-        <pt x="983" y="226" on="1"/>
-        <pt x="1024" y="226" on="0"/>
-        <pt x="1088" y="256" on="1"/>
+        <pt x="471" y="1048" on="1"/>
+        <pt x="471" y="1085" on="0"/>
+        <pt x="522" y="1136" on="0"/>
+        <pt x="560" y="1136" on="1"/>
+        <pt x="596" y="1136" on="0"/>
+        <pt x="648" y="1084" on="0"/>
+        <pt x="648" y="1048" on="1"/>
+        <pt x="648" y="1011" on="0"/>
+        <pt x="596" y="960" on="0"/>
+        <pt x="560" y="960" on="1"/>
+        <pt x="522" y="960" on="0"/>
+        <pt x="471" y="1010" on="0"/>
       </contour>
       <contour>
-        <pt x="627" y="1214" on="1"/>
-        <pt x="591" y="1193" on="1"/>
-        <pt x="452" y="1349" on="1"/>
-        <pt x="386" y="1423" on="0"/>
-        <pt x="386" y="1446" on="1"/>
-        <pt x="386" y="1508" on="0"/>
-        <pt x="446" y="1508" on="1"/>
-        <pt x="482" y="1508" on="0"/>
-        <pt x="513" y="1445" on="1"/>
+        <pt x="471" y="557" on="1"/>
+        <pt x="471" y="594" on="0"/>
+        <pt x="522" y="646" on="0"/>
+        <pt x="560" y="646" on="1"/>
+        <pt x="596" y="646" on="0"/>
+        <pt x="648" y="594" on="0"/>
+        <pt x="648" y="557" on="1"/>
+        <pt x="648" y="521" on="0"/>
+        <pt x="596" y="469" on="0"/>
+        <pt x="560" y="469" on="1"/>
+        <pt x="522" y="469" on="0"/>
+        <pt x="471" y="520" on="0"/>
+      </contour>
+      <contour>
+        <pt x="134" y="856" on="1"/>
+        <pt x="985" y="856" on="1"/>
+        <pt x="985" y="749" on="1"/>
+        <pt x="134" y="749" on="1"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -11307,75 +11335,46 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="guillemotleft" xMin="142" yMin="490" xMax="1222" yMax="1064">
+    <TTGlyph name="guillemotleft" xMin="362" yMin="452" xMax="1002" yMax="1102">
       <contour>
-        <pt x="1222" y="490" on="1"/>
-        <pt x="1114" y="490" on="1"/>
-        <pt x="1114" y="956" on="1"/>
-        <pt x="142" y="956" on="1"/>
-        <pt x="142" y="1064" on="1"/>
-        <pt x="1222" y="1064" on="1"/>
+        <pt x="1002" y="1102" on="1"/>
+        <pt x="1002" y="1021" on="1"/>
+        <pt x="791" y="777" on="1"/>
+        <pt x="1002" y="533" on="1"/>
+        <pt x="1002" y="452" on="1"/>
+        <pt x="670" y="748" on="1"/>
+        <pt x="670" y="806" on="1"/>
+      </contour>
+      <contour>
+        <pt x="694" y="1102" on="1"/>
+        <pt x="694" y="1021" on="1"/>
+        <pt x="484" y="777" on="1"/>
+        <pt x="694" y="533" on="1"/>
+        <pt x="694" y="452" on="1"/>
+        <pt x="362" y="748" on="1"/>
+        <pt x="362" y="806" on="1"/>
       </contour>
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="guillemotright" xMin="175" yMin="97" xMax="1664" yMax="1542">
+    <TTGlyph name="guillemotright" xMin="362" yMin="452" xMax="1002" yMax="1102">
       <contour>
-        <pt x="1664" y="329" on="1"/>
-        <pt x="1551" y="329" on="1"/>
-        <pt x="1551" y="225" on="1"/>
-        <pt x="1551" y="149" on="0"/>
-        <pt x="1617" y="149" on="1"/>
-        <pt x="1640" y="149" on="1"/>
-        <pt x="1640" y="114" on="1"/>
-        <pt x="1309" y="114" on="1"/>
-        <pt x="1309" y="149" on="1"/>
-        <pt x="1339" y="149" on="1"/>
-        <pt x="1418" y="149" on="0"/>
-        <pt x="1418" y="225" on="1"/>
-        <pt x="1418" y="329" on="1"/>
-        <pt x="1078" y="329" on="1"/>
-        <pt x="1078" y="365" on="1"/>
-        <pt x="1306" y="630" on="1"/>
-        <pt x="1340" y="670" on="0"/>
-        <pt x="1499" y="886" on="1"/>
-        <pt x="1551" y="886" on="1"/>
-        <pt x="1551" y="397" on="1"/>
-        <pt x="1664" y="397" on="1"/>
+        <pt x="670" y="1102" on="1"/>
+        <pt x="1002" y="806" on="1"/>
+        <pt x="1002" y="748" on="1"/>
+        <pt x="670" y="452" on="1"/>
+        <pt x="670" y="533" on="1"/>
+        <pt x="880" y="777" on="1"/>
+        <pt x="670" y="1021" on="1"/>
       </contour>
       <contour>
-        <pt x="1377" y="1542" on="1"/>
-        <pt x="451" y="97" on="1"/>
-        <pt x="363" y="97" on="1"/>
-        <pt x="1291" y="1542" on="1"/>
-      </contour>
-      <contour>
-        <pt x="558" y="766" on="1"/>
-        <pt x="210" y="766" on="1"/>
-        <pt x="210" y="802" on="1"/>
-        <pt x="241" y="802" on="1"/>
-        <pt x="318" y="802" on="0"/>
-        <pt x="318" y="871" on="1"/>
-        <pt x="318" y="1338" on="1"/>
-        <pt x="318" y="1415" on="0"/>
-        <pt x="264" y="1415" on="1"/>
-        <pt x="232" y="1415" on="0"/>
-        <pt x="175" y="1395" on="1"/>
-        <pt x="175" y="1430" on="1"/>
-        <pt x="484" y="1542" on="1"/>
-        <pt x="484" y="1510" on="1"/>
-        <pt x="451" y="1504" on="0"/>
-        <pt x="451" y="1459" on="1"/>
-        <pt x="451" y="871" on="1"/>
-        <pt x="451" y="802" on="0"/>
-        <pt x="521" y="802" on="1"/>
-        <pt x="558" y="802" on="1"/>
-      </contour>
-      <contour>
-        <pt x="1418" y="397" on="1"/>
-        <pt x="1418" y="673" on="1"/>
-        <pt x="1309" y="577" on="0"/>
-        <pt x="1161" y="397" on="1"/>
+        <pt x="362" y="1102" on="1"/>
+        <pt x="694" y="806" on="1"/>
+        <pt x="694" y="748" on="1"/>
+        <pt x="362" y="452" on="1"/>
+        <pt x="362" y="533" on="1"/>
+        <pt x="572" y="777" on="1"/>
+        <pt x="362" y="1021" on="1"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -14268,65 +14267,30 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="multiply" xMin="58" yMin="100" xMax="948" yMax="1508">
+    <TTGlyph name="minusmath" xMin="100" yMin="643" xMax="1000" yMax="757">
       <contour>
-        <pt x="948" y="249" on="1"/>
-        <pt x="796" y="100" on="0"/>
-        <pt x="700" y="100" on="1"/>
-        <pt x="614" y="100" on="0"/>
-        <pt x="614" y="196" on="1"/>
-        <pt x="614" y="344" on="1"/>
-        <pt x="376" y="100" on="0"/>
-        <pt x="239" y="100" on="1"/>
-        <pt x="160" y="100" on="0"/>
-        <pt x="108" y="162" on="1"/>
-        <pt x="58" y="221" on="0"/>
-        <pt x="58" y="301" on="1"/>
-        <pt x="58" y="518" on="0"/>
-        <pt x="614" y="769" on="1"/>
-        <pt x="614" y="889" on="1"/>
-        <pt x="614" y="1016" on="0"/>
-        <pt x="490" y="1016" on="1"/>
-        <pt x="376" y="1016" on="0"/>
-        <pt x="299" y="901" on="1"/>
-        <pt x="235" y="806" on="0"/>
-        <pt x="222" y="681" on="1"/>
-        <pt x="155" y="681" on="1"/>
-        <pt x="155" y="921" on="1"/>
-        <pt x="385" y="1073" on="0"/>
-        <pt x="588" y="1073" on="1"/>
-        <pt x="685" y="1073" on="0"/>
-        <pt x="766" y="987" on="0"/>
-        <pt x="766" y="889" on="1"/>
-        <pt x="766" y="264" on="1"/>
-        <pt x="766" y="219" on="0"/>
-        <pt x="807" y="219" on="1"/>
-        <pt x="847" y="219" on="0"/>
-        <pt x="948" y="311" on="1"/>
+        <pt x="100" y="757" on="1"/>
+        <pt x="1000" y="757" on="1"/>
+        <pt x="1000" y="643" on="1"/>
+        <pt x="100" y="643" on="1"/>
       </contour>
+      <instructions/>
+    </TTGlyph>
+
+    <TTGlyph name="multiply" xMin="78" yMin="380" xMax="928" yMax="1228">
       <contour>
-        <pt x="625" y="688" on="1"/>
-        <pt x="481" y="658" on="0"/>
-        <pt x="364" y="585" on="1"/>
-        <pt x="210" y="489" on="0"/>
-        <pt x="210" y="368" on="1"/>
-        <pt x="210" y="306" on="0"/>
-        <pt x="287" y="232" on="0"/>
-        <pt x="349" y="232" on="1"/>
-        <pt x="494" y="232" on="0"/>
-        <pt x="568" y="398" on="1"/>
-        <pt x="623" y="521" on="0"/>
-      </contour>
-      <contour>
-        <pt x="595" y="1214" on="1"/>
-        <pt x="559" y="1193" on="1"/>
-        <pt x="420" y="1349" on="1"/>
-        <pt x="354" y="1423" on="0"/>
-        <pt x="354" y="1446" on="1"/>
-        <pt x="354" y="1508" on="0"/>
-        <pt x="414" y="1508" on="1"/>
-        <pt x="450" y="1508" on="0"/>
-        <pt x="481" y="1445" on="1"/>
+        <pt x="928" y="1145" on="1"/>
+        <pt x="586" y="803" on="1"/>
+        <pt x="928" y="462" on="1"/>
+        <pt x="843" y="380" on="1"/>
+        <pt x="503" y="719" on="1"/>
+        <pt x="162" y="380" on="1"/>
+        <pt x="78" y="462" on="1"/>
+        <pt x="418" y="803" on="1"/>
+        <pt x="78" y="1145" on="1"/>
+        <pt x="162" y="1228" on="1"/>
+        <pt x="503" y="888" on="1"/>
+        <pt x="843" y="1228" on="1"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -14869,66 +14833,47 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="onequarter" xMin="175" yMin="94" xMax="1663" yMax="1542">
+    <TTGlyph name="onequarter" xMin="175" yMin="-25" xMax="1683" yMax="1292">
       <contour>
-        <pt x="1663" y="333" on="1"/>
-        <pt x="1615" y="94" on="1"/>
-        <pt x="1582" y="94" on="1"/>
-        <pt x="1581" y="122" on="0"/>
-        <pt x="1565" y="122" on="1"/>
-        <pt x="1088" y="122" on="1"/>
-        <pt x="1088" y="158" on="1"/>
-        <pt x="1269" y="359" on="0"/>
-        <pt x="1327" y="434" on="1"/>
-        <pt x="1489" y="643" on="0"/>
-        <pt x="1489" y="750" on="1"/>
-        <pt x="1489" y="845" on="0"/>
-        <pt x="1399" y="845" on="1"/>
-        <pt x="1269" y="845" on="0"/>
-        <pt x="1211" y="622" on="1"/>
-        <pt x="1162" y="622" on="1"/>
-        <pt x="1162" y="802" on="1"/>
-        <pt x="1330" y="886" on="0"/>
-        <pt x="1466" y="886" on="1"/>
-        <pt x="1639" y="886" on="0"/>
-        <pt x="1639" y="734" on="1"/>
-        <pt x="1639" y="658" on="0"/>
-        <pt x="1558" y="566" on="1"/>
-        <pt x="1529" y="533" on="0"/>
-        <pt x="1418" y="435" on="1"/>
-        <pt x="1339" y="365" on="0"/>
-        <pt x="1211" y="244" on="1"/>
-        <pt x="1524" y="244" on="1"/>
-        <pt x="1612" y="244" on="0"/>
-        <pt x="1628" y="333" on="1"/>
+        <pt x="1422" y="258" on="1"/>
+        <pt x="1422" y="604" on="1"/>
+        <pt x="1160" y="258" on="1"/>
       </contour>
       <contour>
-        <pt x="1377" y="1542" on="1"/>
-        <pt x="451" y="94" on="1"/>
-        <pt x="363" y="94" on="1"/>
-        <pt x="1291" y="1542" on="1"/>
+        <pt x="1667" y="0" on="1"/>
+        <pt x="1298" y="0" on="1"/>
+        <pt x="1298" y="71" on="1"/>
+        <pt x="1422" y="71" on="1"/>
+        <pt x="1422" y="188" on="1"/>
+        <pt x="1083" y="188" on="1"/>
+        <pt x="1083" y="259" on="1"/>
+        <pt x="1423" y="710" on="1"/>
+        <pt x="1543" y="710" on="1"/>
+        <pt x="1543" y="258" on="1"/>
+        <pt x="1683" y="258" on="1"/>
+        <pt x="1683" y="188" on="1"/>
+        <pt x="1543" y="188" on="1"/>
+        <pt x="1543" y="71" on="1"/>
+        <pt x="1667" y="71" on="1"/>
       </contour>
       <contour>
-        <pt x="558" y="766" on="1"/>
-        <pt x="210" y="766" on="1"/>
-        <pt x="210" y="802" on="1"/>
-        <pt x="241" y="802" on="1"/>
-        <pt x="318" y="802" on="0"/>
-        <pt x="318" y="872" on="1"/>
-        <pt x="318" y="1338" on="1"/>
-        <pt x="318" y="1415" on="0"/>
-        <pt x="264" y="1415" on="1"/>
-        <pt x="233" y="1415" on="0"/>
-        <pt x="175" y="1395" on="1"/>
-        <pt x="175" y="1430" on="1"/>
-        <pt x="484" y="1542" on="1"/>
-        <pt x="484" y="1510" on="1"/>
-        <pt x="451" y="1504" on="0"/>
-        <pt x="451" y="1459" on="1"/>
-        <pt x="451" y="872" on="1"/>
-        <pt x="451" y="802" on="0"/>
-        <pt x="521" y="802" on="1"/>
-        <pt x="558" y="802" on="1"/>
+        <pt x="199" y="568" on="1"/>
+        <pt x="199" y="639" on="1"/>
+        <pt x="346" y="639" on="1"/>
+        <pt x="346" y="1178" on="1"/>
+        <pt x="175" y="1088" on="1"/>
+        <pt x="175" y="1168" on="1"/>
+        <pt x="379" y="1278" on="1"/>
+        <pt x="466" y="1278" on="1"/>
+        <pt x="466" y="639" on="1"/>
+        <pt x="613" y="639" on="1"/>
+        <pt x="613" y="568" on="1"/>
+      </contour>
+      <contour>
+        <pt x="1230" y="1292" on="1"/>
+        <pt x="1357" y="1292" on="1"/>
+        <pt x="556" y="-25" on="1"/>
+        <pt x="429" y="-25" on="1"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -16948,12 +16893,99 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="registered" xMin="82" yMin="1297" xMax="603" yMax="1405">
+    <TTGlyph name="registered" xMin="291" yMin="0" xMax="1550" yMax="1262">
       <contour>
-        <pt x="603" y="1297" on="1"/>
-        <pt x="82" y="1297" on="1"/>
-        <pt x="82" y="1405" on="1"/>
-        <pt x="603" y="1405" on="1"/>
+        <pt x="811" y="672" on="1"/>
+        <pt x="917" y="672" on="1"/>
+        <pt x="988" y="672" on="0"/>
+        <pt x="1058" y="737" on="0"/>
+        <pt x="1058" y="801" on="1"/>
+        <pt x="1058" y="864" on="0"/>
+        <pt x="987" y="928" on="0"/>
+        <pt x="917" y="928" on="1"/>
+        <pt x="811" y="928" on="1"/>
+      </contour>
+      <contour>
+        <pt x="1020" y="641" on="1"/>
+        <pt x="1056" y="629" on="0"/>
+        <pt x="1106" y="586" on="0"/>
+        <pt x="1123" y="552" on="1"/>
+        <pt x="1221" y="357" on="1"/>
+        <pt x="1286" y="357" on="1"/>
+        <pt x="1286" y="299" on="1"/>
+        <pt x="1125" y="299" on="1"/>
+        <pt x="1013" y="515" on="1"/>
+        <pt x="983" y="575" on="0"/>
+        <pt x="931" y="615" on="0"/>
+        <pt x="889" y="615" on="1"/>
+        <pt x="811" y="615" on="1"/>
+        <pt x="811" y="357" on="1"/>
+        <pt x="882" y="357" on="1"/>
+        <pt x="882" y="299" on="1"/>
+        <pt x="613" y="299" on="1"/>
+        <pt x="613" y="357" on="1"/>
+        <pt x="683" y="357" on="1"/>
+        <pt x="683" y="928" on="1"/>
+        <pt x="613" y="928" on="1"/>
+        <pt x="613" y="985" on="1"/>
+        <pt x="966" y="985" on="1"/>
+        <pt x="1074" y="985" on="0"/>
+        <pt x="1185" y="890" on="0"/>
+        <pt x="1185" y="797" on="1"/>
+        <pt x="1185" y="727" on="0"/>
+        <pt x="1103" y="649" on="0"/>
+      </contour>
+      <contour>
+        <pt x="921" y="1175" on="1"/>
+        <pt x="809" y="1175" on="0"/>
+        <pt x="617" y="1095" on="0"/>
+        <pt x="537" y="1015" on="1"/>
+        <pt x="458" y="936" on="0"/>
+        <pt x="377" y="741" on="0"/>
+        <pt x="377" y="630" on="1"/>
+        <pt x="377" y="519" on="0"/>
+        <pt x="458" y="327" on="0"/>
+        <pt x="537" y="247" on="1"/>
+        <pt x="617" y="167" on="0"/>
+        <pt x="809" y="87" on="0"/>
+        <pt x="921" y="87" on="1"/>
+        <pt x="1033" y="87" on="0"/>
+        <pt x="1226" y="167" on="0"/>
+        <pt x="1306" y="247" on="1"/>
+        <pt x="1385" y="326" on="0"/>
+        <pt x="1464" y="519" on="0"/>
+        <pt x="1464" y="630" on="1"/>
+        <pt x="1464" y="743" on="0"/>
+        <pt x="1384" y="936" on="0"/>
+        <pt x="1306" y="1015" on="1"/>
+        <pt x="1226" y="1095" on="0"/>
+        <pt x="1033" y="1175" on="0"/>
+      </contour>
+      <contour>
+        <pt x="921" y="1262" on="1"/>
+        <pt x="1050" y="1262" on="0"/>
+        <pt x="1273" y="1169" on="0"/>
+        <pt x="1366" y="1076" on="1"/>
+        <pt x="1459" y="983" on="0"/>
+        <pt x="1550" y="761" on="0"/>
+        <pt x="1550" y="630" on="1"/>
+        <pt x="1550" y="501" on="0"/>
+        <pt x="1459" y="279" on="0"/>
+        <pt x="1366" y="186" on="1"/>
+        <pt x="1273" y="94" on="0"/>
+        <pt x="1050" y="0" on="0"/>
+        <pt x="921" y="0" on="1"/>
+        <pt x="791" y="0" on="0"/>
+        <pt x="568" y="94" on="0"/>
+        <pt x="475" y="186" on="1"/>
+        <pt x="382" y="279" on="0"/>
+        <pt x="291" y="501" on="0"/>
+        <pt x="291" y="630" on="1"/>
+        <pt x="291" y="761" on="0"/>
+        <pt x="382" y="983" on="0"/>
+        <pt x="475" y="1076" on="1"/>
+        <pt x="568" y="1169" on="0"/>
+        <pt x="791" y="1262" on="0"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -17302,34 +17334,76 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="section" xMin="61" yMin="1249" xMax="626" yMax="1451">
+    <TTGlyph name="section" xMin="151" yMin="-172" xMax="890" yMax="1338">
       <contour>
-        <pt x="626" y="1350" on="1"/>
-        <pt x="626" y="1308" on="0"/>
-        <pt x="567" y="1249" on="0"/>
-        <pt x="525" y="1249" on="1"/>
-        <pt x="483" y="1249" on="0"/>
-        <pt x="424" y="1308" on="0"/>
-        <pt x="424" y="1350" on="1"/>
-        <pt x="424" y="1391" on="0"/>
-        <pt x="482" y="1451" on="0"/>
-        <pt x="523" y="1451" on="1"/>
-        <pt x="566" y="1451" on="0"/>
-        <pt x="626" y="1393" on="0"/>
+        <pt x="403" y="824" on="1"/>
+        <pt x="344" y="783" on="0"/>
+        <pt x="295" y="710" on="0"/>
+        <pt x="295" y="664" on="1"/>
+        <pt x="295" y="547" on="0"/>
+        <pt x="615" y="369" on="1"/>
+        <pt x="643" y="353" on="1"/>
+        <pt x="694" y="386" on="0"/>
+        <pt x="746" y="471" on="0"/>
+        <pt x="746" y="521" on="1"/>
+        <pt x="746" y="587" on="0"/>
+        <pt x="623" y="705" on="0"/>
       </contour>
       <contour>
-        <pt x="262" y="1351" on="1"/>
-        <pt x="262" y="1309" on="0"/>
-        <pt x="203" y="1250" on="0"/>
-        <pt x="161" y="1250" on="1"/>
-        <pt x="119" y="1250" on="0"/>
-        <pt x="61" y="1309" on="0"/>
-        <pt x="61" y="1351" on="1"/>
-        <pt x="61" y="1392" on="0"/>
-        <pt x="119" y="1451" on="0"/>
-        <pt x="160" y="1451" on="1"/>
-        <pt x="203" y="1451" on="0"/>
-        <pt x="262" y="1394" on="0"/>
+        <pt x="799" y="1288" on="1"/>
+        <pt x="799" y="1111" on="1"/>
+        <pt x="719" y="1111" on="1"/>
+        <pt x="717" y="1174" on="0"/>
+        <pt x="625" y="1247" on="0"/>
+        <pt x="548" y="1247" on="1"/>
+        <pt x="460" y="1247" on="0"/>
+        <pt x="359" y="1162" on="0"/>
+        <pt x="359" y="1089" on="1"/>
+        <pt x="359" y="1003" on="0"/>
+        <pt x="575" y="883" on="1"/>
+        <pt x="598" y="869" on="0"/>
+        <pt x="609" y="863" on="1"/>
+        <pt x="780" y="767" on="0"/>
+        <pt x="890" y="635" on="0"/>
+        <pt x="890" y="548" on="1"/>
+        <pt x="890" y="465" on="0"/>
+        <pt x="798" y="354" on="0"/>
+        <pt x="697" y="315" on="1"/>
+        <pt x="766" y="274" on="0"/>
+        <pt x="830" y="163" on="0"/>
+        <pt x="830" y="83" on="1"/>
+        <pt x="830" y="-33" on="0"/>
+        <pt x="651" y="-172" on="0"/>
+        <pt x="499" y="-172" on="1"/>
+        <pt x="419" y="-172" on="0"/>
+        <pt x="279" y="-148" on="0"/>
+        <pt x="211" y="-122" on="1"/>
+        <pt x="211" y="62" on="1"/>
+        <pt x="292" y="61" on="1"/>
+        <pt x="293" y="-10" on="0"/>
+        <pt x="389" y="-81" on="0"/>
+        <pt x="483" y="-81" on="1"/>
+        <pt x="574" y="-81" on="0"/>
+        <pt x="681" y="5" on="0"/>
+        <pt x="681" y="79" on="1"/>
+        <pt x="681" y="179" on="0"/>
+        <pt x="480" y="290" on="1"/>
+        <pt x="462" y="301" on="0"/>
+        <pt x="452" y="306" on="1"/>
+        <pt x="262" y="414" on="0"/>
+        <pt x="151" y="546" on="0"/>
+        <pt x="151" y="633" on="1"/>
+        <pt x="151" y="715" on="0"/>
+        <pt x="255" y="832" on="0"/>
+        <pt x="351" y="860" on="1"/>
+        <pt x="279" y="903" on="0"/>
+        <pt x="209" y="1014" on="0"/>
+        <pt x="209" y="1083" on="1"/>
+        <pt x="209" y="1198" on="0"/>
+        <pt x="385" y="1338" on="0"/>
+        <pt x="531" y="1338" on="1"/>
+        <pt x="600" y="1338" on="0"/>
+        <pt x="733" y="1313" on="0"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -20906,52 +20980,79 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="threequarters" xMin="-10" yMin="-331" xMax="782" yMax="1005">
+    <TTGlyph name="threequarters" xMin="135" yMin="-25" xMax="1683" yMax="1292">
       <contour>
-        <pt x="603" y="886" on="1"/>
-        <pt x="603" y="836" on="0"/>
-        <pt x="533" y="766" on="0"/>
-        <pt x="483" y="766" on="1"/>
-        <pt x="433" y="766" on="0"/>
-        <pt x="364" y="836" on="0"/>
-        <pt x="364" y="886" on="1"/>
-        <pt x="364" y="935" on="0"/>
-        <pt x="432" y="1005" on="0"/>
-        <pt x="481" y="1005" on="1"/>
-        <pt x="532" y="1005" on="0"/>
-        <pt x="603" y="937" on="0"/>
+        <pt x="1422" y="258" on="1"/>
+        <pt x="1422" y="604" on="1"/>
+        <pt x="1160" y="258" on="1"/>
       </contour>
       <contour>
-        <pt x="782" y="-180" on="1"/>
-        <pt x="509" y="-331" on="0"/>
-        <pt x="277" y="-331" on="1"/>
-        <pt x="157" y="-331" on="0"/>
-        <pt x="80" y="-280" on="1"/>
-        <pt x="-10" y="-221" on="0"/>
-        <pt x="-10" y="-106" on="1"/>
-        <pt x="-10" y="-10" on="0"/>
-        <pt x="58" y="84" on="1"/>
-        <pt x="96" y="137" on="0"/>
-        <pt x="199" y="235" on="1"/>
-        <pt x="323" y="353" on="0"/>
-        <pt x="367" y="427" on="1"/>
-        <pt x="430" y="532" on="0"/>
-        <pt x="431" y="670" on="1"/>
-        <pt x="531" y="670" on="1"/>
-        <pt x="529" y="515" on="0"/>
-        <pt x="488" y="409" on="1"/>
-        <pt x="452" y="316" on="0"/>
-        <pt x="350" y="182" on="1"/>
-        <pt x="208" y="-4" on="0"/>
-        <pt x="208" y="-102" on="1"/>
-        <pt x="208" y="-181" on="0"/>
-        <pt x="307" y="-274" on="0"/>
-        <pt x="387" y="-274" on="1"/>
-        <pt x="531" y="-274" on="0"/>
-        <pt x="626" y="-144" on="1"/>
-        <pt x="710" y="-29" on="0"/>
-        <pt x="716" y="122" on="1"/>
-        <pt x="782" y="122" on="1"/>
+        <pt x="1667" y="0" on="1"/>
+        <pt x="1298" y="0" on="1"/>
+        <pt x="1298" y="71" on="1"/>
+        <pt x="1422" y="71" on="1"/>
+        <pt x="1422" y="188" on="1"/>
+        <pt x="1083" y="188" on="1"/>
+        <pt x="1083" y="259" on="1"/>
+        <pt x="1423" y="710" on="1"/>
+        <pt x="1543" y="710" on="1"/>
+        <pt x="1543" y="258" on="1"/>
+        <pt x="1683" y="258" on="1"/>
+        <pt x="1683" y="188" on="1"/>
+        <pt x="1543" y="188" on="1"/>
+        <pt x="1543" y="71" on="1"/>
+        <pt x="1667" y="71" on="1"/>
+      </contour>
+      <contour>
+        <pt x="156" y="1248" on="1"/>
+        <pt x="218" y="1270" on="0"/>
+        <pt x="332" y="1292" on="0"/>
+        <pt x="382" y="1292" on="1"/>
+        <pt x="500" y="1292" on="0"/>
+        <pt x="626" y="1200" on="0"/>
+        <pt x="626" y="1116" on="1"/>
+        <pt x="626" y="1055" on="0"/>
+        <pt x="536" y="970" on="0"/>
+        <pt x="455" y="955" on="1"/>
+        <pt x="556" y="942" on="0"/>
+        <pt x="659" y="841" on="0"/>
+        <pt x="659" y="756" on="1"/>
+        <pt x="659" y="659" on="0"/>
+        <pt x="511" y="555" on="0"/>
+        <pt x="372" y="555" on="1"/>
+        <pt x="311" y="555" on="0"/>
+        <pt x="193" y="579" on="0"/>
+        <pt x="135" y="603" on="1"/>
+        <pt x="135" y="747" on="1"/>
+        <pt x="194" y="746" on="1"/>
+        <pt x="199" y="683" on="0"/>
+        <pt x="282" y="618" on="0"/>
+        <pt x="360" y="618" on="1"/>
+        <pt x="440" y="618" on="0"/>
+        <pt x="527" y="693" on="0"/>
+        <pt x="527" y="762" on="1"/>
+        <pt x="527" y="842" on="0"/>
+        <pt x="440" y="922" on="0"/>
+        <pt x="354" y="922" on="1"/>
+        <pt x="309" y="922" on="1"/>
+        <pt x="309" y="985" on="1"/>
+        <pt x="332" y="985" on="1"/>
+        <pt x="415" y="985" on="0"/>
+        <pt x="499" y="1048" on="0"/>
+        <pt x="499" y="1111" on="1"/>
+        <pt x="499" y="1168" on="0"/>
+        <pt x="430" y="1229" on="0"/>
+        <pt x="365" y="1229" on="1"/>
+        <pt x="296" y="1229" on="0"/>
+        <pt x="222" y="1175" on="0"/>
+        <pt x="216" y="1119" on="1"/>
+        <pt x="156" y="1119" on="1"/>
+      </contour>
+      <contour>
+        <pt x="1230" y="1292" on="1"/>
+        <pt x="1357" y="1292" on="1"/>
+        <pt x="556" y="-25" on="1"/>
+        <pt x="429" y="-25" on="1"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -22612,18 +22713,45 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="yen" xMin="161" yMin="-313" xMax="244" yMax="1551">
+    <TTGlyph name="yen" xMin="56" yMin="0" xMax="1222" yMax="1314">
       <contour>
-        <pt x="244" y="809" on="1"/>
-        <pt x="161" y="809" on="1"/>
-        <pt x="161" y="1551" on="1"/>
-        <pt x="244" y="1551" on="1"/>
-      </contour>
-      <contour>
-        <pt x="244" y="-313" on="1"/>
-        <pt x="161" y="-313" on="1"/>
-        <pt x="161" y="429" on="1"/>
-        <pt x="244" y="429" on="1"/>
+        <pt x="387" y="0" on="1"/>
+        <pt x="387" y="93" on="1"/>
+        <pt x="555" y="93" on="1"/>
+        <pt x="555" y="416" on="1"/>
+        <pt x="200" y="416" on="1"/>
+        <pt x="200" y="509" on="1"/>
+        <pt x="555" y="509" on="1"/>
+        <pt x="555" y="566" on="1"/>
+        <pt x="483" y="690" on="1"/>
+        <pt x="200" y="690" on="1"/>
+        <pt x="200" y="782" on="1"/>
+        <pt x="431" y="782" on="1"/>
+        <pt x="178" y="1220" on="1"/>
+        <pt x="56" y="1220" on="1"/>
+        <pt x="56" y="1314" on="1"/>
+        <pt x="543" y="1314" on="1"/>
+        <pt x="543" y="1220" on="1"/>
+        <pt x="389" y="1220" on="1"/>
+        <pt x="691" y="688" on="1"/>
+        <pt x="989" y="1220" on="1"/>
+        <pt x="842" y="1220" on="1"/>
+        <pt x="842" y="1314" on="1"/>
+        <pt x="1222" y="1314" on="1"/>
+        <pt x="1222" y="1220" on="1"/>
+        <pt x="1097" y="1220" on="1"/>
+        <pt x="847" y="782" on="1"/>
+        <pt x="1087" y="782" on="1"/>
+        <pt x="1087" y="690" on="1"/>
+        <pt x="794" y="690" on="1"/>
+        <pt x="732" y="583" on="1"/>
+        <pt x="732" y="509" on="1"/>
+        <pt x="1087" y="509" on="1"/>
+        <pt x="1087" y="416" on="1"/>
+        <pt x="732" y="416" on="1"/>
+        <pt x="732" y="93" on="1"/>
+        <pt x="899" y="93" on="1"/>
+        <pt x="899" y="0" on="1"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -22999,13 +23127,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      Maghribi Assile Regular; Version 1.000; elhizazi1
+      Maghribi Assile Regular; Version 1.001; elhizazi1
     </namerecord>
     <namerecord nameID="4" platformID="1" platEncID="0" langID="0x0" unicode="True">
       Maghribi Assile Regular
     </namerecord>
     <namerecord nameID="5" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      Version 1.000
+      Version 1.001
     </namerecord>
     <namerecord nameID="6" platformID="1" platEncID="0" langID="0x0" unicode="True">
       MaghribiAssile-Regular
@@ -23041,13 +23169,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      Maghribi Assile Regular; Version 1.000; elhizazi1
+      Maghribi Assile Regular; Version 1.001; elhizazi1
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Maghribi Assile Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.001
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       MaghribiAssile-Regular
@@ -23342,6 +23470,7 @@
       <psName name="lamwithalefisolated"/>
       <psName name="lamwithaleffinal"/>
       <psName name="zerowidthnobreakspace"/>
+      <psName name="minusmath"/>
     </extraNames>
   </post>
 
